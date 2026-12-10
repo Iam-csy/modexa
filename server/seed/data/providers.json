@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Anthropic",
+    "slug": "anthropic",
+    "description": "AI company that builds the Claude family of models, available through the Claude API.",
+    "website": "https://www.anthropic.com",
+    "logoUrl": ""
+  },
+  {
+    "name": "OpenAI",
+    "slug": "openai",
+    "description": "AI company behind the GPT family of models and the OpenAI API.",
+    "website": "https://openai.com",
+    "logoUrl": ""
+  },
+  {
+    "name": "Google",
+    "slug": "google",
+    "description": "Builds the Gemini family of models, available through the Gemini Developer API and Google AI Studio.",
+    "website": "https://ai.google.dev",
+    "logoUrl": ""
+  }
+]
